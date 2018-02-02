@@ -1,3 +1,12 @@
+#2018-02-2
+## Vad har jag gjort idag?
+* Bytt ut menyikon mot navgiationsbar
+## Vad har jag lärt mig?
+* Jag har lärt mig att använda transitions bättre
+* Det var jobbigt att fixa så att mina element gjorde som jag ville
+## Vad ska jag göra nästa gång?
+* Lägga in fler sidor
+
 # 2018-01-26
 ## Vad har jag gjort idag?
 * Fixat header och menyknapp
@@ -19,3 +28,4 @@
 * Att synka till GitHub
 ## Vad ska jag göra nästa gång?
 * Skapa en huvudsida i CSS
+
