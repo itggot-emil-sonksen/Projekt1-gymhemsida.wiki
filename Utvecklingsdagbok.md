@@ -1,4 +1,4 @@
-#2018-02-2
+# 2018-02-2
 ## Vad har jag gjort idag?
 * Bytt ut menyikon mot navgiationsbar
 ## Vad har jag lärt mig?
