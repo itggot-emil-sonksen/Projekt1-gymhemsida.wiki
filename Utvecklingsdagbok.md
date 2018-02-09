@@ -1,3 +1,11 @@
+# 2018-02-9
+## Vad har jag gjort idag?
+* Fixat med färgerna
+## Vad har jag lärt mig?
+* Att jag är stensämst på CSS
+## Vad ska jag göra nästa gång?
+* Fråga Arvid hur fan man ska göra
+
 # 2018-02-2
 ## Vad har jag gjort idag?
 * Bytt ut menyikon mot navgiationsbar
