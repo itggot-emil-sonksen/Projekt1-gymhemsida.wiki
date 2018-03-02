@@ -1,3 +1,11 @@
+#2018-03-02
+## Vad har jag gjort idag?
+* Jag blev i princip klar med min hemsida
+## Vad har jag lärt mig?
+* Jag hade lite problem med min JS för jag kan inte JS
+## Vad ska jag göra nästa gång?
+* Lägga in transitions eller nåt
+
 # 2018-02-9
 ## Vad har jag gjort idag?
 * Fixat med färgerna
