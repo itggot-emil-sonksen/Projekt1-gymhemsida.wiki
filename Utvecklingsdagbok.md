@@ -1,4 +1,12 @@
-#2018-03-02
+# 2018-03-23
+## Vad har jag gjort idag?
+* Jag har bildhanterar i PS och fixat min header
+## Vad har jag lärt mig?
+* Inte särskilt mycket PS i alla fall
+## Vad ska jag göra nästa gång?
+* Bli klar
+
+# 2018-03-02
 ## Vad har jag gjort idag?
 * Jag blev i princip klar med min hemsida
 ## Vad har jag lärt mig?
